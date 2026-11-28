@@ -1,0 +1,233 @@
+{
+  "session_key": 11423,
+  "session_name": "Practice 3",
+  "session_type": "Practice",
+  "date_start": "2026-11-28T14:30:00+00:00",
+  "date_end": "2026-11-28T15:30:00+00:00",
+  "meeting_key": 1301,
+  "meeting_name": "Qatar Grand Prix",
+  "location": "Lusail",
+  "is_race": false,
+  "results": [
+    {
+      "position": 1,
+      "driver_number": 12,
+      "driver_code": "ANT",
+      "driver_name": "Kimi Antonelli",
+      "team": "Mercedes",
+      "best_lap": 82.4,
+      "best_lap_time": "1:22.400",
+      "gap_to_fastest": 0
+    },
+    {
+      "position": 2,
+      "driver_number": 63,
+      "driver_code": "RUS",
+      "driver_name": "George Russell",
+      "team": "Mercedes",
+      "best_lap": 82.649,
+      "best_lap_time": "1:22.649",
+      "gap_to_fastest": 0.249
+    },
+    {
+      "position": 3,
+      "driver_number": 3,
+      "driver_code": "VER",
+      "driver_name": "Max Verstappen",
+      "team": "Red Bull Racing",
+      "best_lap": 82.91,
+      "best_lap_time": "1:22.910",
+      "gap_to_fastest": 0.51
+    },
+    {
+      "position": 4,
+      "driver_number": 6,
+      "driver_code": "HAD",
+      "driver_name": "Isack Hadjar",
+      "team": "Red Bull Racing",
+      "best_lap": 83.087,
+      "best_lap_time": "1:23.087",
+      "gap_to_fastest": 0.687
+    },
+    {
+      "position": 5,
+      "driver_number": 16,
+      "driver_code": "LEC",
+      "driver_name": "Charles Leclerc",
+      "team": "Ferrari",
+      "best_lap": 83.208,
+      "best_lap_time": "1:23.208",
+      "gap_to_fastest": 0.808
+    },
+    {
+      "position": 6,
+      "driver_number": 1,
+      "driver_code": "NOR",
+      "driver_name": "Lando Norris",
+      "team": "McLaren",
+      "best_lap": 83.268,
+      "best_lap_time": "1:23.268",
+      "gap_to_fastest": 0.868
+    },
+    {
+      "position": 7,
+      "driver_number": 81,
+      "driver_code": "PIA",
+      "driver_name": "Oscar Piastri",
+      "team": "McLaren",
+      "best_lap": 83.289,
+      "best_lap_time": "1:23.289",
+      "gap_to_fastest": 0.889
+    },
+    {
+      "position": 8,
+      "driver_number": 41,
+      "driver_code": "LIN",
+      "driver_name": "Arvid Lindblad",
+      "team": "Racing Bulls",
+      "best_lap": 83.651,
+      "best_lap_time": "1:23.651",
+      "gap_to_fastest": 1.251
+    },
+    {
+      "position": 9,
+      "driver_number": 44,
+      "driver_code": "HAM",
+      "driver_name": "Lewis Hamilton",
+      "team": "Ferrari",
+      "best_lap": 83.776,
+      "best_lap_time": "1:23.776",
+      "gap_to_fastest": 1.376
+    },
+    {
+      "position": 10,
+      "driver_number": 30,
+      "driver_code": "LAW",
+      "driver_name": "Liam Lawson",
+      "team": "Racing Bulls",
+      "best_lap": 84.059,
+      "best_lap_time": "1:24.059",
+      "gap_to_fastest": 1.659
+    },
+    {
+      "position": 11,
+      "driver_number": 27,
+      "driver_code": "HUL",
+      "driver_name": "Nico Hulkenberg",
+      "team": "Audi",
+      "best_lap": 84.197,
+      "best_lap_time": "1:24.197",
+      "gap_to_fastest": 1.797
+    },
+    {
+      "position": 12,
+      "driver_number": 5,
+      "driver_code": "BOR",
+      "driver_name": "Gabriel Bortoleto",
+      "team": "Audi",
+      "best_lap": 84.231,
+      "best_lap_time": "1:24.231",
+      "gap_to_fastest": 1.831
+    },
+    {
+      "position": 13,
+      "driver_number": 87,
+      "driver_code": "BEA",
+      "driver_name": "Oliver Bearman",
+      "team": "Haas F1 Team",
+      "best_lap": 84.343,
+      "best_lap_time": "1:24.343",
+      "gap_to_fastest": 1.943
+    },
+    {
+      "position": 14,
+      "driver_number": 10,
+      "driver_code": "GAS",
+      "driver_name": "Pierre Gasly",
+      "team": "Alpine",
+      "best_lap": 84.381,
+      "best_lap_time": "1:24.381",
+      "gap_to_fastest": 1.981
+    },
+    {
+      "position": 15,
+      "driver_number": 51,
+      "driver_code": "CAM",
+      "driver_name": "Rafael Camara",
+      "team": "Haas F1 Team",
+      "best_lap": 84.63,
+      "best_lap_time": "1:24.630",
+      "gap_to_fastest": 2.23
+    },
+    {
+      "position": 16,
+      "driver_number": 43,
+      "driver_code": "COL",
+      "driver_name": "Franco Colapinto",
+      "team": "Alpine",
+      "best_lap": 84.638,
+      "best_lap_time": "1:24.638",
+      "gap_to_fastest": 2.238
+    },
+    {
+      "position": 17,
+      "driver_number": 14,
+      "driver_code": "ALO",
+      "driver_name": "Fernando Alonso",
+      "team": "Aston Martin",
+      "best_lap": 85.096,
+      "best_lap_time": "1:25.096",
+      "gap_to_fastest": 2.696
+    },
+    {
+      "position": 18,
+      "driver_number": 55,
+      "driver_code": "SAI",
+      "driver_name": "Carlos Sainz",
+      "team": "Williams",
+      "best_lap": 85.177,
+      "best_lap_time": "1:25.177",
+      "gap_to_fastest": 2.777
+    },
+    {
+      "position": 19,
+      "driver_number": 23,
+      "driver_code": "ALB",
+      "driver_name": "Alexander Albon",
+      "team": "Williams",
+      "best_lap": 85.321,
+      "best_lap_time": "1:25.321",
+      "gap_to_fastest": 2.921
+    },
+    {
+      "position": 20,
+      "driver_number": 18,
+      "driver_code": "STR",
+      "driver_name": "Lance Stroll",
+      "team": "Aston Martin",
+      "best_lap": 85.765,
+      "best_lap_time": "1:25.765",
+      "gap_to_fastest": 3.365
+    },
+    {
+      "position": 21,
+      "driver_number": 77,
+      "driver_code": "BOT",
+      "driver_name": "Valtteri Bottas",
+      "team": "Cadillac",
+      "best_lap": 86.257,
+      "best_lap_time": "1:26.257",
+      "gap_to_fastest": 3.857
+    },
+    {
+      "position": 22,
+      "driver_number": 11,
+      "driver_code": "PER",
+      "driver_name": "Sergio Perez",
+      "team": "Cadillac",
+      "best_lap": 86.906,
+      "best_lap_time": "1:26.906",
+      "gap_to_fastest": 4.506
+    }
+  ]
+}
