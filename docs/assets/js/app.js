@@ -78,27 +78,72 @@ async function getConstructorStandings() {
     }));
 }
 
-async function getNextRace() {
+async function getScheduleRaces() {
     if (!dataCache.schedule) dataCache.schedule = await loadLocalData('schedule');
-    if (!dataCache.schedule) return null;
-    const races = dataCache.schedule.MRData?.RaceTable?.Races || [];
+    return dataCache.schedule?.MRData?.RaceTable?.Races || [];
+}
+
+function sessionDate(block) {
+    if (!block?.date) return null;
+    return new Date(`${block.date}T${block.time || '00:00:00Z'}`);
+}
+
+function raceWeekend(race) {
+    const raceDate = sessionDate({ date: race.date, time: race.time });
+    const stamps = ['FirstPractice', 'SecondPractice', 'ThirdPractice', 'Qualifying', 'Sprint', 'SprintQualifying', 'SprintShootout']
+        .map(key => sessionDate(race[key]))
+        .filter(Boolean);
+    if (raceDate) stamps.push(raceDate);
+    const start = new Date(Math.min(...stamps.map(d => d.getTime())));
+    return { start, end: raceDate };
+}
+
+function formatWeekend(start, end) {
+    const months = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+    const startDay = start.getUTCDate();
+    const endDay = end.getUTCDate();
+    const startMonth = months[start.getUTCMonth()];
+    const endMonth = months[end.getUTCMonth()];
+    if (start.getUTCMonth() === end.getUTCMonth() && start.getUTCFullYear() === end.getUTCFullYear()) {
+        return `${startDay}–${endDay} ${endMonth}`;
+    }
+    return `${startDay} ${startMonth}–${endDay} ${endMonth}`;
+}
+
+async function getNextRace() {
+    const races = await getScheduleRaces();
+    if (!races.length) return null;
     const now = new Date();
     const nextRace = races.find(r => new Date(`${r.date}T${r.time || '00:00:00Z'}`) > now);
     if (!nextRace) return null;
-    
+
     const raceDate = new Date(`${nextRace.date}T${nextRace.time || '00:00:00Z'}`);
     const sessions = [];
-    
-    if (nextRace.FirstPractice) sessions.push({ name: 'FP1', date: new Date(`${nextRace.FirstPractice.date}T${nextRace.FirstPractice.time || '00:00:00Z'}`) });
-    if (nextRace.SecondPractice) sessions.push({ name: 'FP2', date: new Date(`${nextRace.SecondPractice.date}T${nextRace.SecondPractice.time || '00:00:00Z'}`) });
-    if (nextRace.ThirdPractice) sessions.push({ name: 'FP3', date: new Date(`${nextRace.ThirdPractice.date}T${nextRace.ThirdPractice.time || '00:00:00Z'}`) });
-    if (nextRace.SprintQualifying) sessions.push({ name: 'Sprint Quali', date: new Date(`${nextRace.SprintQualifying.date}T${nextRace.SprintQualifying.time || '00:00:00Z'}`) });
-    if (nextRace.Sprint) sessions.push({ name: 'Sprint', date: new Date(`${nextRace.Sprint.date}T${nextRace.Sprint.time || '00:00:00Z'}`) });
-    if (nextRace.Qualifying) sessions.push({ name: 'Qualifying', date: new Date(`${nextRace.Qualifying.date}T${nextRace.Qualifying.time || '00:00:00Z'}`) });
+
+    if (nextRace.FirstPractice) sessions.push({ name: 'FP1', date: sessionDate(nextRace.FirstPractice) });
+    if (nextRace.SecondPractice) sessions.push({ name: 'FP2', date: sessionDate(nextRace.SecondPractice) });
+    if (nextRace.ThirdPractice) sessions.push({ name: 'FP3', date: sessionDate(nextRace.ThirdPractice) });
+    if (nextRace.SprintQualifying) sessions.push({ name: 'Sprint Quali', date: sessionDate(nextRace.SprintQualifying) });
+    if (nextRace.Sprint) sessions.push({ name: 'Sprint', date: sessionDate(nextRace.Sprint) });
+    if (nextRace.Qualifying) sessions.push({ name: 'Qualifying', date: sessionDate(nextRace.Qualifying) });
     sessions.push({ name: 'Race', date: raceDate });
     sessions.sort((a, b) => a.date - b.date);
-    
-    return { name: nextRace.raceName, date: raceDate, circuit: nextRace.Circuit?.circuitName || '', country: nextRace.Circuit?.Location?.country || '', sessions };
+
+    const weekend = raceWeekend(nextRace);
+    const round = parseInt(nextRace.round, 10);
+    const total = races.length;
+    return {
+        name: nextRace.raceName,
+        date: raceDate,
+        circuit: nextRace.Circuit?.circuitName || '',
+        country: nextRace.Circuit?.Location?.country || '',
+        sessions,
+        round,
+        total,
+        isFinale: round === total,
+        weekendStart: weekend.start,
+        weekendEnd: weekend.end
+    };
 }
 
 async function getLatestSession() {
@@ -262,6 +307,15 @@ function renderNextRace(race) {
         return;
     }
     document.getElementById('next-race-name').textContent = race.name;
+    const roundEl = document.getElementById('next-race-round');
+    if (roundEl) {
+        const bits = [];
+        if (race.round && race.total) bits.push(`Round ${race.round} of ${race.total}`);
+        if (race.isFinale) bits.push('Last race of the season');
+        if (race.weekendStart && race.weekendEnd) bits.push(formatWeekend(race.weekendStart, race.weekendEnd));
+        roundEl.textContent = bits.join(' · ');
+        roundEl.classList.toggle('is-finale', Boolean(race.isFinale));
+    }
     document.getElementById('next-race-date').textContent = formatDate(race.date);
     document.getElementById('next-race-circuit').textContent = `📍 ${race.circuit}${race.country ? ', ' + race.country : ''}`;
     
@@ -356,6 +410,7 @@ async function loadAll() {
         renderNextRace(nextRace);
         renderLatestResults(latestSession);
         updateCountdown(nextRace);
+        await renderSeasonCalendar();
     } catch (error) {
         console.error('Failed to load:', error);
         showError(document.getElementById('driver-standings'), 'Failed to load');
@@ -371,6 +426,8 @@ function updateCountdown(race) {
     const countdownSeconds = document.getElementById('countdown-seconds');
     
     if (!race || !countdownDays) return;
+    const countdownLabel = document.querySelector('#countdown-banner .countdown-label');
+    if (countdownLabel) countdownLabel.textContent = race.isFinale ? 'Last race' : 'Next race';
     if (countdownRace) countdownRace.textContent = race.name;
     
     function tick() {
@@ -386,6 +443,90 @@ function updateCountdown(race) {
         requestAnimationFrame(tick);
     }
     tick();
+}
+
+
+async function renderSeasonCalendar() {
+    const list = document.getElementById('season-calendar');
+    const summary = document.getElementById('calendar-summary');
+    const title = document.getElementById('calendar-title');
+    if (!list) return;
+
+    const races = await getScheduleRaces();
+    if (!races.length) {
+        if (summary) summary.textContent = 'No races on the calendar yet.';
+        list.innerHTML = '';
+        return;
+    }
+
+    const season = races[0].season || String(new Date().getUTCFullYear());
+    const total = races.length;
+    if (title) title.textContent = `${season} Calendar`;
+
+    const now = new Date();
+    const months = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+    const rows = races.map(race => {
+        const weekend = raceWeekend(race);
+        const round = parseInt(race.round, 10);
+        return {
+            race,
+            weekend,
+            round,
+            done: weekend.end < now,
+            live: weekend.start <= now && now <= weekend.end,
+            isFinale: round === total,
+            sprint: Boolean(race.Sprint)
+        };
+    });
+
+    const doneCount = rows.filter(row => row.done).length;
+    const current = rows.find(row => row.live) || rows.find(row => !row.done);
+    if (summary) {
+        const left = total - doneCount;
+        let where = 'The season is finished.';
+        if (current) {
+            const shortName = current.race.raceName.replace(' Grand Prix', '');
+            const when = formatWeekend(current.weekend.start, current.weekend.end);
+            if (current.isFinale && (current.live || !current.done)) {
+                where = `${shortName}, ${when}, is the last race.`;
+            } else if (current.live) {
+                where = `${shortName} is this weekend, ${when}. Round ${current.round} of ${total}.`;
+            } else {
+                where = `Next is ${shortName}, ${when}. Round ${current.round} of ${total}.`;
+            }
+        }
+        summary.textContent = `${total} races. ${doneCount} done, ${left} to go. ${where}`;
+    }
+
+    let html = '';
+    let lastMonth = '';
+    rows.forEach(row => {
+        const monthKey = `${row.weekend.start.getUTCFullYear()}-${row.weekend.start.getUTCMonth()}`;
+        if (monthKey !== lastMonth) {
+            lastMonth = monthKey;
+            html += `<div class="cal-month">${months[row.weekend.start.getUTCMonth()]}</div>`;
+        }
+        const classes = ['cal-row'];
+        if (row.done) classes.push('is-done');
+        if (row.live) classes.push('is-now');
+        const tags = [];
+        if (row.live) tags.push('<span class="cal-badge now">This weekend</span>');
+        else if (current && row.round === current.round && !row.done) tags.push('<span class="cal-badge now">Next</span>');
+        if (row.sprint) tags.push('<span class="cal-badge">Sprint</span>');
+        if (row.isFinale) tags.push('<span class="cal-badge finale">Last race</span>');
+        const place = [row.race.Circuit?.circuitName, row.race.Circuit?.Location?.country].filter(Boolean).join(' · ');
+        html += `
+            <div class="${classes.join(' ')}">
+                <div class="cal-round">${String(row.round).padStart(2, '0')}</div>
+                <div class="cal-when">${formatWeekend(row.weekend.start, row.weekend.end)}</div>
+                <div class="cal-main">
+                    <div class="cal-name">${row.race.raceName}</div>
+                    <div class="cal-meta">${place}</div>
+                </div>
+                <div class="cal-tags">${tags.join('')}</div>
+            </div>`;
+    });
+    list.innerHTML = html;
 }
 
 document.addEventListener('DOMContentLoaded', loadAll);

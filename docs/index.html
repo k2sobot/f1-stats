@@ -51,8 +51,8 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Titillium+Web:wght@400;600;700;900&display=swap" rel="stylesheet">
 
-    <link rel="stylesheet" href="assets/css/style.css?t=20261102">
-    <script src="assets/js/app.js?t=20261102" defer></script>
+    <link rel="stylesheet" href="assets/css/style.css?t=20261204">
+    <script src="assets/js/app.js?t=20261204" defer></script>
 </head>
 <body class="antialiased">
 
@@ -102,7 +102,7 @@
                 <div class="champion-kicker">2026 Drivers' Champion</div>
                 <div class="champion-name">Kimi Antonelli</div>
             </div>
-            <p class="champion-detail">Clinched after the Mexico City Grand Prix. 390 points, 111 ahead of Verstappen. Three races left, 78 still available.</p>
+            <p class="champion-detail">Clinched. 427 points after Qatar, 111 ahead of Verstappen. Abu Dhabi, 4–6 December, is the last race.</p>
         </div>
     </div>
 
@@ -149,11 +149,18 @@
                 <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-5">
                     <div>
                         <div id="next-race-name" class="text-2xl sm:text-3xl font-black tracking-tight">Loading...</div>
+                        <div id="next-race-round" class="next-round"></div>
                         <div id="next-race-date" class="meta mt-1"></div>
                     </div>
                     <div id="next-race-circuit" class="meta"></div>
                 </div>
                 <div id="session-times"></div>
+            </section>
+
+            <section class="lg:col-span-2 panel" aria-labelledby="calendar-title">
+                <h2 id="calendar-title" class="panel-title">Season Calendar</h2>
+                <p id="calendar-summary" class="meta mb-4">Loading the season...</p>
+                <div id="season-calendar"></div>
             </section>
 
             <section class="panel" aria-labelledby="driver-standings-title">
