@@ -448,13 +448,11 @@ function updateCountdown(race) {
 
 async function renderSeasonCalendar() {
     const list = document.getElementById('season-calendar');
-    const summary = document.getElementById('calendar-summary');
     const title = document.getElementById('calendar-title');
     if (!list) return;
 
     const races = await getScheduleRaces();
     if (!races.length) {
-        if (summary) summary.textContent = 'No races on the calendar yet.';
         list.innerHTML = '';
         return;
     }
@@ -479,24 +477,7 @@ async function renderSeasonCalendar() {
         };
     });
 
-    const doneCount = rows.filter(row => row.done).length;
     const current = rows.find(row => row.live) || rows.find(row => !row.done);
-    if (summary) {
-        const left = total - doneCount;
-        let where = 'The season is finished.';
-        if (current) {
-            const shortName = current.race.raceName.replace(' Grand Prix', '');
-            const when = formatWeekend(current.weekend.start, current.weekend.end);
-            if (current.isFinale && (current.live || !current.done)) {
-                where = `${shortName}, ${when}, is the last race.`;
-            } else if (current.live) {
-                where = `${shortName} is this weekend, ${when}. Round ${current.round} of ${total}.`;
-            } else {
-                where = `Next is ${shortName}, ${when}. Round ${current.round} of ${total}.`;
-            }
-        }
-        summary.textContent = `${total} races. ${doneCount} done, ${left} to go. ${where}`;
-    }
 
     let html = '';
     let lastMonth = '';
