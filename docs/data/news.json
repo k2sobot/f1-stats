@@ -1,19 +1,26 @@
 {
-  "lastUpdated": "2026-12-04T14:24:54.347Z",
+  "lastUpdated": "2026-12-05T15:16:18.730Z",
   "total": 5,
   "articles": [
+    {
+      "title": "Norris heads Verstappen in Abu Dhabi practice",
+      "link": "https://www.bbc.co.uk/sport/formula1/articles/cm3vgey1evpxo?at_medium=RSS",
+      "description": "McLaren's Lando Norris is fastest from Red Bull's Max Verstappen in Friday practice at the Abu Dhabi Grand Prix.",
+      "pubDate": "Fri, 04 Dec 2026 15:19:52 GMT",
+      "source": "BBC Sport F1"
+    },
+    {
+      "title": "How to follow Abu Dhabi Grand Prix on the BBC",
+      "link": "https://www.bbc.co.uk/sport/formula1/articles/c3x29n5dkr47o?at_medium=RSS",
+      "description": "All the key BBC coverage details for the Abu Dhabi Grand Prix, which takes place from 4 to 6 December.",
+      "pubDate": "Fri, 04 Dec 2026 14:49:30 GMT",
+      "source": "BBC Sport F1"
+    },
     {
       "title": "Andrew Benson Q&A: Send us your questions",
       "link": "https://www.bbc.co.uk/sport/formula1/articles/ckg3y15zje8o?at_medium=RSS",
       "description": "Our F1 correspondent Andrew Benson is doing a weekly Q&A this season, so get your questions in now.",
       "pubDate": "Fri, 04 Dec 2026 14:10:57 GMT",
-      "source": "BBC Sport F1"
-    },
-    {
-      "title": "Norris heads Verstappen in Abu Dhabi practice",
-      "link": "https://www.bbc.co.uk/sport/formula1/articles/cm3vgey1evpxo?at_medium=RSS",
-      "description": "McLaren's Lando Norris is fastest from Red Bull's Max Verstappen in Friday practice at the Abu Dhabi Grand Prix.",
-      "pubDate": "Fri, 04 Dec 2026 14:10:22 GMT",
       "source": "BBC Sport F1"
     },
     {
@@ -28,13 +35,6 @@
       "link": "https://www.bbc.co.uk/sport/formula1/articles/cmj4rl8k8g8wo?at_medium=RSS",
       "description": "Lewis Hamilton says he \"can do better\" in terms of avoiding on-track conflict with Ferrari team-mate Charles Leclerc.",
       "pubDate": "Thu, 03 Dec 2026 15:48:27 GMT",
-      "source": "BBC Sport F1"
-    },
-    {
-      "title": "How to follow Abu Dhabi Grand Prix on the BBC",
-      "link": "https://www.bbc.co.uk/sport/formula1/articles/c3x29n5dkr47o?at_medium=RSS",
-      "description": "All the key BBC coverage details for the Abu Dhabi Grand Prix, which takes place from 4 to 6 December.",
-      "pubDate": "Thu, 03 Dec 2026 10:50:01 GMT",
       "source": "BBC Sport F1"
     }
   ]
