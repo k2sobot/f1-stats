@@ -41,16 +41,6 @@
     },
     {
       "position": 4,
-      "driver_number": 1,
-      "driver_code": "NOR",
-      "driver_name": "Lando Norris",
-      "team": "McLaren",
-      "best_lap": 5265.425,
-      "best_lap_time": "+8.790",
-      "gap_to_fastest": 8.79
-    },
-    {
-      "position": 5,
       "driver_number": 63,
       "driver_code": "RUS",
       "driver_name": "George Russell",
@@ -58,6 +48,16 @@
       "best_lap": 5266.168,
       "best_lap_time": "+9.533",
       "gap_to_fastest": 9.533
+    },
+    {
+      "position": 5,
+      "driver_number": 1,
+      "driver_code": "NOR",
+      "driver_name": "Lando Norris",
+      "team": "McLaren",
+      "best_lap": 5270.425,
+      "best_lap_time": "+13.790",
+      "gap_to_fastest": 13.79
     },
     {
       "position": 6,
