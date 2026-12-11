@@ -1,7 +1,14 @@
 {
-  "lastUpdated": "2026-12-10T22:01:35.364Z",
+  "lastUpdated": "2026-12-11T22:56:44.085Z",
   "total": 5,
   "articles": [
+    {
+      "title": "FIA orders Russia to close offices in occupied Ukraine",
+      "link": "https://www.bbc.co.uk/sport/formula1/articles/cm4gnyn2dwxeo?at_medium=RSS",
+      "description": "Russia is ordered to close offices of its automobile federation that have been opened in occupied parts of Ukraine.",
+      "pubDate": "Fri, 11 Dec 2026 15:31:48 GMT",
+      "source": "BBC Sport F1"
+    },
     {
       "title": "Wheatley to become Aston Martin team principal",
       "link": "https://www.bbc.co.uk/sport/formula1/articles/c6vg27eeq3vko?at_medium=RSS",
@@ -17,13 +24,6 @@
       "source": "BBC Sport F1"
     },
     {
-      "title": "Ferrari champions? Horner at Alpine? Revisiting our bold F1 predictions",
-      "link": "https://www.espn.com/f1/story/_/id/50730244/bold-predictions-formula-1-2026-revisited",
-      "description": "Formula 1's 2026 season has come to an end, so ESPN has revisited bold predictions made at the start of the year.",
-      "pubDate": "Thu, 10 Dec 2026 05:46:40 EST",
-      "source": "ESPN F1"
-    },
-    {
       "title": "Verstappen's title? Antonelli to prove greatness? What 2026 tells us about 2027",
       "link": "https://www.bbc.co.uk/sport/formula1/articles/cw62pd721q27o?at_medium=RSS",
       "description": "What can we learn from how the 2026 season ended for 2027? F1 correspondent Andrew Benson analyses in detail.",
@@ -31,11 +31,11 @@
       "source": "BBC Sport F1"
     },
     {
-      "title": "Max Verstappen's Abu Dhabi win makes it clear: He's the man to beat in F1 in 2027",
-      "link": "https://www.espn.com/racing/f1/story/_/id/50703550/max-verstappen-abu-dhabi-f1-win",
-      "description": "With five wins in the final eight races of 2026, including Sunday's season finale, Max Verstappen is reminding everyone that next year is his year.",
-      "pubDate": "Wed, 9 Dec 2026 04:26:40 EST",
-      "source": "ESPN F1"
+      "title": "More sprints and engine tweaks - what's new in F1 in 2027?",
+      "link": "https://www.bbc.co.uk/sport/formula1/articles/c574pje0p2v8o?at_medium=RSS",
+      "description": "With the 2026 season complete, BBC Sport breaks down what to expect in F1 next year, including more sprint races and Portugal and Istanbul's return.",
+      "pubDate": "Wed, 09 Dec 2026 07:27:48 GMT",
+      "source": "BBC Sport F1"
     }
   ]
 }
