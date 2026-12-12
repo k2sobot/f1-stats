@@ -22,22 +22,22 @@
             }
           },
           "date": "2027-03-14",
-          "time": "11:00:00Z",
+          "time": "15:00:00Z",
           "FirstPractice": {
             "date": "2027-03-12",
-            "time": "08:00:00Z"
+            "time": "11:30:00Z"
           },
           "Qualifying": {
             "date": "2027-03-13",
-            "time": "11:00:00Z"
+            "time": "16:00:00Z"
           },
           "SprintQualifying": {
             "date": "2027-03-12",
-            "time": "11:00:00Z"
+            "time": "15:30:00Z"
           },
           "Sprint": {
             "date": "2027-03-13",
-            "time": "08:00:00Z"
+            "time": "12:00:00Z"
           }
         },
         {
@@ -53,22 +53,22 @@
             }
           },
           "date": "2027-03-21",
-          "time": "11:00:00Z",
+          "time": "18:00:00Z",
           "FirstPractice": {
             "date": "2027-03-19",
-            "time": "08:00:00Z"
+            "time": "13:30:00Z"
           },
           "SecondPractice": {
             "date": "2027-03-19",
-            "time": "11:00:00Z"
+            "time": "17:00:00Z"
           },
           "ThirdPractice": {
             "date": "2027-03-20",
-            "time": "08:00:00Z"
+            "time": "13:30:00Z"
           },
           "Qualifying": {
             "date": "2027-03-20",
-            "time": "11:00:00Z"
+            "time": "17:00:00Z"
           }
         },
         {
@@ -84,22 +84,22 @@
             }
           },
           "date": "2027-04-04",
-          "time": "04:00:00Z",
+          "time": "05:00:00Z",
           "FirstPractice": {
             "date": "2027-04-02",
-            "time": "01:00:00Z"
+            "time": "02:30:00Z"
           },
           "Qualifying": {
             "date": "2027-04-03",
-            "time": "04:00:00Z"
+            "time": "06:00:00Z"
           },
           "SprintQualifying": {
             "date": "2027-04-02",
-            "time": "04:00:00Z"
+            "time": "06:30:00Z"
           },
           "Sprint": {
             "date": "2027-04-03",
-            "time": "01:00:00Z"
+            "time": "02:00:00Z"
           }
         },
         {
@@ -115,18 +115,18 @@
             }
           },
           "date": "2027-04-11",
-          "time": "05:00:00Z",
+          "time": "06:00:00Z",
           "FirstPractice": {
             "date": "2027-04-09",
-            "time": "02:00:00Z"
+            "time": "02:30:00Z"
           },
           "Qualifying": {
             "date": "2027-04-10",
-            "time": "05:00:00Z"
+            "time": "06:00:00Z"
           },
           "SprintQualifying": {
             "date": "2027-04-09",
-            "time": "05:00:00Z"
+            "time": "06:30:00Z"
           },
           "Sprint": {
             "date": "2027-04-10",
@@ -146,22 +146,22 @@
             }
           },
           "date": "2027-04-18",
-          "time": "06:00:00Z",
+          "time": "07:00:00Z",
           "FirstPractice": {
             "date": "2027-04-16",
-            "time": "03:00:00Z"
+            "time": "05:30:00Z"
           },
           "SecondPractice": {
             "date": "2027-04-16",
-            "time": "06:00:00Z"
+            "time": "09:00:00Z"
           },
           "ThirdPractice": {
             "date": "2027-04-17",
-            "time": "03:00:00Z"
+            "time": "04:30:00Z"
           },
           "Qualifying": {
             "date": "2027-04-17",
-            "time": "06:00:00Z"
+            "time": "08:00:00Z"
           }
         },
         {
@@ -180,15 +180,15 @@
           "time": "20:00:00Z",
           "FirstPractice": {
             "date": "2027-04-30",
-            "time": "17:00:00Z"
+            "time": "17:30:00Z"
           },
           "SecondPractice": {
             "date": "2027-04-30",
-            "time": "20:00:00Z"
+            "time": "21:00:00Z"
           },
           "ThirdPractice": {
             "date": "2027-05-01",
-            "time": "17:00:00Z"
+            "time": "16:30:00Z"
           },
           "Qualifying": {
             "date": "2027-05-01",
@@ -208,10 +208,10 @@
             }
           },
           "date": "2027-05-23",
-          "time": "20:00:00Z",
+          "time": "19:00:00Z",
           "FirstPractice": {
             "date": "2027-05-21",
-            "time": "17:00:00Z"
+            "time": "16:30:00Z"
           },
           "Qualifying": {
             "date": "2027-05-22",
@@ -219,11 +219,11 @@
           },
           "SprintQualifying": {
             "date": "2027-05-21",
-            "time": "20:00:00Z"
+            "time": "20:30:00Z"
           },
           "Sprint": {
             "date": "2027-05-22",
-            "time": "17:00:00Z"
+            "time": "16:00:00Z"
           }
         },
         {
@@ -242,15 +242,15 @@
           "time": "13:00:00Z",
           "FirstPractice": {
             "date": "2027-06-04",
-            "time": "10:00:00Z"
+            "time": "10:30:00Z"
           },
           "Qualifying": {
             "date": "2027-06-05",
-            "time": "13:00:00Z"
+            "time": "14:00:00Z"
           },
           "SprintQualifying": {
             "date": "2027-06-04",
-            "time": "13:00:00Z"
+            "time": "14:30:00Z"
           },
           "Sprint": {
             "date": "2027-06-05",
@@ -273,19 +273,19 @@
           "time": "14:00:00Z",
           "FirstPractice": {
             "date": "2027-06-18",
-            "time": "11:00:00Z"
+            "time": "12:30:00Z"
           },
           "SecondPractice": {
             "date": "2027-06-18",
-            "time": "14:00:00Z"
+            "time": "16:00:00Z"
           },
           "ThirdPractice": {
             "date": "2027-06-19",
-            "time": "11:00:00Z"
+            "time": "11:30:00Z"
           },
           "Qualifying": {
             "date": "2027-06-19",
-            "time": "14:00:00Z"
+            "time": "15:00:00Z"
           }
         },
         {
@@ -304,15 +304,15 @@
           "time": "14:00:00Z",
           "FirstPractice": {
             "date": "2027-07-02",
-            "time": "11:00:00Z"
+            "time": "11:30:00Z"
           },
           "Qualifying": {
             "date": "2027-07-03",
-            "time": "14:00:00Z"
+            "time": "15:00:00Z"
           },
           "SprintQualifying": {
             "date": "2027-07-02",
-            "time": "14:00:00Z"
+            "time": "15:30:00Z"
           },
           "Sprint": {
             "date": "2027-07-03",
@@ -335,19 +335,19 @@
           "time": "13:00:00Z",
           "FirstPractice": {
             "date": "2027-07-09",
-            "time": "10:00:00Z"
+            "time": "11:30:00Z"
           },
           "SecondPractice": {
             "date": "2027-07-09",
-            "time": "13:00:00Z"
+            "time": "15:00:00Z"
           },
           "ThirdPractice": {
             "date": "2027-07-10",
-            "time": "10:00:00Z"
+            "time": "10:30:00Z"
           },
           "Qualifying": {
             "date": "2027-07-10",
-            "time": "13:00:00Z"
+            "time": "14:00:00Z"
           }
         },
         {
@@ -366,19 +366,19 @@
           "time": "13:00:00Z",
           "FirstPractice": {
             "date": "2027-07-23",
-            "time": "10:00:00Z"
+            "time": "11:30:00Z"
           },
           "SecondPractice": {
             "date": "2027-07-23",
-            "time": "13:00:00Z"
+            "time": "15:00:00Z"
           },
           "ThirdPractice": {
             "date": "2027-07-24",
-            "time": "10:00:00Z"
+            "time": "10:30:00Z"
           },
           "Qualifying": {
             "date": "2027-07-24",
-            "time": "13:00:00Z"
+            "time": "14:00:00Z"
           }
         },
         {
@@ -397,19 +397,19 @@
           "time": "13:00:00Z",
           "FirstPractice": {
             "date": "2027-07-30",
-            "time": "10:00:00Z"
+            "time": "11:30:00Z"
           },
           "SecondPractice": {
             "date": "2027-07-30",
-            "time": "13:00:00Z"
+            "time": "15:00:00Z"
           },
           "ThirdPractice": {
             "date": "2027-07-31",
-            "time": "10:00:00Z"
+            "time": "10:30:00Z"
           },
           "Qualifying": {
             "date": "2027-07-31",
-            "time": "13:00:00Z"
+            "time": "14:00:00Z"
           }
         },
         {
@@ -428,15 +428,15 @@
           "time": "13:00:00Z",
           "FirstPractice": {
             "date": "2027-09-03",
-            "time": "10:00:00Z"
+            "time": "10:30:00Z"
           },
           "Qualifying": {
             "date": "2027-09-04",
-            "time": "13:00:00Z"
+            "time": "14:00:00Z"
           },
           "SprintQualifying": {
             "date": "2027-09-03",
-            "time": "13:00:00Z"
+            "time": "14:30:00Z"
           },
           "Sprint": {
             "date": "2027-09-04",
@@ -459,19 +459,19 @@
           "time": "13:00:00Z",
           "FirstPractice": {
             "date": "2027-09-10",
-            "time": "10:00:00Z"
+            "time": "11:30:00Z"
           },
           "SecondPractice": {
             "date": "2027-09-10",
-            "time": "13:00:00Z"
+            "time": "15:00:00Z"
           },
           "ThirdPractice": {
             "date": "2027-09-11",
-            "time": "10:00:00Z"
+            "time": "10:30:00Z"
           },
           "Qualifying": {
             "date": "2027-09-11",
-            "time": "13:00:00Z"
+            "time": "14:00:00Z"
           }
         },
         {
@@ -487,22 +487,22 @@
             }
           },
           "date": "2027-09-26",
-          "time": "10:00:00Z",
+          "time": "11:00:00Z",
           "FirstPractice": {
             "date": "2027-09-24",
-            "time": "07:00:00Z"
+            "time": "08:30:00Z"
           },
           "SecondPractice": {
             "date": "2027-09-24",
-            "time": "10:00:00Z"
+            "time": "12:00:00Z"
           },
           "ThirdPractice": {
             "date": "2027-09-25",
-            "time": "07:00:00Z"
+            "time": "08:30:00Z"
           },
           "Qualifying": {
             "date": "2027-09-25",
-            "time": "10:00:00Z"
+            "time": "12:00:00Z"
           }
         },
         {
@@ -518,22 +518,22 @@
             }
           },
           "date": "2027-10-03",
-          "time": "11:00:00Z",
+          "time": "12:00:00Z",
           "FirstPractice": {
             "date": "2027-10-01",
-            "time": "08:00:00Z"
+            "time": "10:30:00Z"
           },
           "SecondPractice": {
             "date": "2027-10-01",
-            "time": "11:00:00Z"
+            "time": "14:00:00Z"
           },
           "ThirdPractice": {
             "date": "2027-10-02",
-            "time": "08:00:00Z"
+            "time": "09:30:00Z"
           },
           "Qualifying": {
             "date": "2027-10-02",
-            "time": "11:00:00Z"
+            "time": "13:00:00Z"
           }
         },
         {
@@ -549,22 +549,22 @@
             }
           },
           "date": "2027-10-10",
-          "time": "06:00:00Z",
+          "time": "12:00:00Z",
           "FirstPractice": {
             "date": "2027-10-08",
-            "time": "03:00:00Z"
+            "time": "09:30:00Z"
           },
           "SecondPractice": {
             "date": "2027-10-08",
-            "time": "06:00:00Z"
+            "time": "13:00:00Z"
           },
           "ThirdPractice": {
             "date": "2027-10-09",
-            "time": "03:00:00Z"
+            "time": "09:30:00Z"
           },
           "Qualifying": {
             "date": "2027-10-09",
-            "time": "06:00:00Z"
+            "time": "13:00:00Z"
           }
         },
         {
@@ -580,10 +580,10 @@
             }
           },
           "date": "2027-10-24",
-          "time": "21:00:00Z",
+          "time": "20:00:00Z",
           "FirstPractice": {
             "date": "2027-10-22",
-            "time": "18:00:00Z"
+            "time": "17:30:00Z"
           },
           "SecondPractice": {
             "date": "2027-10-22",
@@ -591,7 +591,7 @@
           },
           "ThirdPractice": {
             "date": "2027-10-23",
-            "time": "18:00:00Z"
+            "time": "17:30:00Z"
           },
           "Qualifying": {
             "date": "2027-10-23",
@@ -611,10 +611,10 @@
             }
           },
           "date": "2027-10-31",
-          "time": "21:00:00Z",
+          "time": "20:00:00Z",
           "FirstPractice": {
             "date": "2027-10-29",
-            "time": "18:00:00Z"
+            "time": "17:30:00Z"
           },
           "SecondPractice": {
             "date": "2027-10-29",
@@ -622,7 +622,7 @@
           },
           "ThirdPractice": {
             "date": "2027-10-30",
-            "time": "18:00:00Z"
+            "time": "17:30:00Z"
           },
           "Qualifying": {
             "date": "2027-10-30",
@@ -642,10 +642,10 @@
             }
           },
           "date": "2027-11-07",
-          "time": "18:00:00Z",
+          "time": "17:00:00Z",
           "FirstPractice": {
             "date": "2027-11-05",
-            "time": "15:00:00Z"
+            "time": "14:30:00Z"
           },
           "Qualifying": {
             "date": "2027-11-06",
@@ -653,11 +653,11 @@
           },
           "SprintQualifying": {
             "date": "2027-11-05",
-            "time": "18:00:00Z"
+            "time": "18:30:00Z"
           },
           "Sprint": {
             "date": "2027-11-06",
-            "time": "15:00:00Z"
+            "time": "14:00:00Z"
           }
         },
         {
@@ -672,23 +672,23 @@
               "country": "United States"
             }
           },
-          "date": "2027-11-20",
-          "time": "23:00:00Z",
+          "date": "2027-11-21",
+          "time": "04:00:00Z",
           "FirstPractice": {
-            "date": "2027-11-18",
-            "time": "20:00:00Z"
+            "date": "2027-11-19",
+            "time": "00:30:00Z"
           },
           "SecondPractice": {
-            "date": "2027-11-18",
-            "time": "23:00:00Z"
+            "date": "2027-11-19",
+            "time": "04:00:00Z"
           },
           "ThirdPractice": {
-            "date": "2027-11-19",
-            "time": "20:00:00Z"
+            "date": "2027-11-20",
+            "time": "00:30:00Z"
           },
           "Qualifying": {
-            "date": "2027-11-19",
-            "time": "23:00:00Z"
+            "date": "2027-11-20",
+            "time": "04:00:00Z"
           }
         },
         {
@@ -704,22 +704,22 @@
             }
           },
           "date": "2027-12-05",
-          "time": "11:00:00Z",
+          "time": "16:00:00Z",
           "FirstPractice": {
             "date": "2027-12-03",
-            "time": "08:00:00Z"
+            "time": "13:30:00Z"
           },
           "Qualifying": {
             "date": "2027-12-04",
-            "time": "11:00:00Z"
+            "time": "18:00:00Z"
           },
           "SprintQualifying": {
             "date": "2027-12-03",
-            "time": "11:00:00Z"
+            "time": "17:30:00Z"
           },
           "Sprint": {
             "date": "2027-12-04",
-            "time": "08:00:00Z"
+            "time": "14:00:00Z"
           }
         },
         {
@@ -735,22 +735,22 @@
             }
           },
           "date": "2027-12-12",
-          "time": "10:00:00Z",
+          "time": "13:00:00Z",
           "FirstPractice": {
             "date": "2027-12-10",
-            "time": "07:00:00Z"
+            "time": "09:30:00Z"
           },
           "Qualifying": {
             "date": "2027-12-11",
-            "time": "10:00:00Z"
+            "time": "14:00:00Z"
           },
           "SprintQualifying": {
             "date": "2027-12-10",
-            "time": "10:00:00Z"
+            "time": "13:30:00Z"
           },
           "Sprint": {
             "date": "2027-12-11",
-            "time": "07:00:00Z"
+            "time": "10:00:00Z"
           }
         }
       ]
