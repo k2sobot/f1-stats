@@ -1,7 +1,14 @@
 {
-  "lastUpdated": "2026-12-11T22:56:44.085Z",
+  "lastUpdated": "2026-12-12T21:40:49.487Z",
   "total": 5,
   "articles": [
+    {
+      "title": "FIA rejects McLaren bid to overturn Norris penalty",
+      "link": "https://www.bbc.co.uk/sport/formula1/articles/ck9d7800ej48o?at_medium=RSS",
+      "description": "F1's governing body rejects McLaren's attempt to overturn a penalty for Lando Norris in Abu Dhabi that cost them third place in the constructors' championship.",
+      "pubDate": "Sat, 12 Dec 2026 11:27:56 GMT",
+      "source": "BBC Sport F1"
+    },
     {
       "title": "FIA orders Russia to close offices in occupied Ukraine",
       "link": "https://www.bbc.co.uk/sport/formula1/articles/cm4gnyn2dwxeo?at_medium=RSS",
@@ -28,13 +35,6 @@
       "link": "https://www.bbc.co.uk/sport/formula1/articles/cw62pd721q27o?at_medium=RSS",
       "description": "What can we learn from how the 2026 season ended for 2027? F1 correspondent Andrew Benson analyses in detail.",
       "pubDate": "Thu, 10 Dec 2026 06:56:12 GMT",
-      "source": "BBC Sport F1"
-    },
-    {
-      "title": "More sprints and engine tweaks - what's new in F1 in 2027?",
-      "link": "https://www.bbc.co.uk/sport/formula1/articles/c574pje0p2v8o?at_medium=RSS",
-      "description": "With the 2026 season complete, BBC Sport breaks down what to expect in F1 next year, including more sprint races and Portugal and Istanbul's return.",
-      "pubDate": "Wed, 09 Dec 2026 07:27:48 GMT",
       "source": "BBC Sport F1"
     }
   ]
