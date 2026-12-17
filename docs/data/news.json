@@ -1,20 +1,13 @@
 {
-  "lastUpdated": "2026-12-16T16:45:54.730Z",
+  "lastUpdated": "2026-12-17T12:29:36.713Z",
   "total": 5,
   "articles": [
     {
-      "title": "Long-time Verstappen engineer to start as McLaren chief racing officer in July",
-      "link": "https://www.espn.com/f1/story/_/id/50790393/max-verstappen-gianpiero-lambiase-red-bull-mclaren",
-      "description": "McLaren has confirmed Gianpiero Lambiase, Max Verstappen's long-time race engineer, will start work as their chief racing officer on July 1 next year.",
-      "pubDate": "Tue, 15 Dec 2026 20:57:12 EST",
-      "source": "ESPN F1"
-    },
-    {
-      "title": "Brundle: Hamilton and Leclerc will be 'pretty shocked' by Vasseur exit",
-      "link": "https://www.espn.com/f1/story/_/id/50787669/martin-brundle-fred-vasseur-ferrari",
-      "description": "Ferrari driver's Lewis Hamilton and Charles Leclerc will be \"pretty shocked\" by team principal, Fred Vasseur's, sudden departure from the team just one week after the season finale in Abu Dhabi.",
-      "pubDate": "Tue, 15 Dec 2026 14:13:36 EST",
-      "source": "ESPN F1"
+      "title": "Ferrari want 'confident humility' from new team boss",
+      "link": "https://www.bbc.co.uk/sport/formula1/articles/cq1433epmm2zo?at_medium=RSS",
+      "description": "Ferrari chief executive officer Benedetto Vigna outlines the qualities he would want the next team principal to have.",
+      "pubDate": "Thu, 17 Dec 2026 11:55:07 GMT",
+      "source": "BBC Sport F1"
     },
     {
       "title": "Verstappen race engineer Lambiase to join McLaren in July",
@@ -24,18 +17,25 @@
       "source": "BBC Sport F1"
     },
     {
-      "title": "Hamilton pays tribute to Vasseur: F1 career wouldn't look the same without him",
-      "link": "https://www.espn.com/f1/story/_/id/50789233/lewis-hamilton-fred-vasseur-ferrari-exit",
-      "description": "Lewis Hamilton has paid an emotional tribute to outgoing Ferrari team principal Fred Vasseur, saying his career would not have been the same without him.",
-      "pubDate": "Tue, 15 Dec 2026 09:59:24 EST",
-      "source": "ESPN F1"
+      "title": "Vasseur resigns as Ferrari team boss after difficult season",
+      "link": "https://www.bbc.co.uk/sport/formula1/articles/c6lywezvrrn8o?at_medium=RSS",
+      "description": "Frederic Vasseur resigns as Ferrari team principal with immediate effect.",
+      "pubDate": "Mon, 14 Dec 2026 10:08:56 GMT",
+      "source": "BBC Sport F1"
     },
     {
-      "title": "Why Vasseur quit Ferrari amid Hamilton, Leclerc tension -- and is Horner the answer?",
-      "link": "https://www.espn.com/f1/story/_/id/50779310/ferrari-fred-vasseur-christian-horner-why",
-      "description": "Fred Vasseur's shock resignation from Ferrari raises two immediate questions -- why now, and is this the moment Formula 1's most frustrating team turns to Christian Horner?",
-      "pubDate": "Mon, 14 Dec 2026 09:59:34 EST",
-      "source": "ESPN F1"
+      "title": "Aston Martin ditch sponsor that supplies Israeli army",
+      "link": "https://www.bbc.co.uk/sport/formula1/articles/c6zxvznrkvpko?at_medium=RSS",
+      "description": "Aston Martin has ended its sponsorship contract with a company that makes drones for the Israeli army.",
+      "pubDate": "Sun, 13 Dec 2026 21:14:00 GMT",
+      "source": "BBC Sport F1"
+    },
+    {
+      "title": "FIA rejects McLaren bid to overturn Norris penalty",
+      "link": "https://www.bbc.co.uk/sport/formula1/articles/ck9d7800ej48o?at_medium=RSS",
+      "description": "F1's governing body rejects McLaren's attempt to overturn a penalty for Lando Norris in Abu Dhabi that cost them third place in the constructors' championship.",
+      "pubDate": "Sat, 12 Dec 2026 11:27:56 GMT",
+      "source": "BBC Sport F1"
     }
   ]
 }
