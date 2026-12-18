@@ -1,40 +1,40 @@
 {
-  "lastUpdated": "2026-12-17T12:29:36.713Z",
+  "lastUpdated": "2026-12-18T12:04:56.084Z",
   "total": 5,
   "articles": [
+    {
+      "title": "Ferrari rocked by second senior departure in a week as Togninalli leaves",
+      "link": "https://www.espn.com/f1/story/_/id/50817001/ferrari-matteo-togninalli-fred-vasseur",
+      "description": "Ferrari's head of track engineering, Matteo Togninalli, has left the team, marking the second big departure this week after the resignation of team principal Fred Vasseur on Monday.",
+      "pubDate": "Fri, 18 Dec 2026 05:45:51 EST",
+      "source": "ESPN F1"
+    },
+    {
+      "title": "Ferrari fire head of track engineering Togninalli",
+      "link": "https://www.bbc.co.uk/sport/formula1/articles/cxlyll4y5q9vo?at_medium=RSS",
+      "description": "Ferrari fire Matteo Togninalli from his position as head of track engineering.",
+      "pubDate": "Fri, 18 Dec 2026 10:23:24 GMT",
+      "source": "BBC Sport F1"
+    },
+    {
+      "title": "F1 dream 'not finished' for IndyCar recruit Dunne",
+      "link": "https://www.bbc.co.uk/sport/motorsport/articles/ckwy99593lx8o?at_medium=RSS",
+      "description": "Formula 2 champion Alex Dunne says his goal of racing in Formula 1 is \"not finished\" as he eyes up a possible dual-role along with his confirmed IndyCar schedule.",
+      "pubDate": "Thu, 17 Dec 2026 18:14:55 GMT",
+      "source": "BBC Sport F1"
+    },
+    {
+      "title": "Ferrari want harmony and humility from next F1 boss. So, no Christian Horner?",
+      "link": "https://www.espn.com/f1/story/_/id/50809147/ferrari-next-f1-boss-christian-horner",
+      "description": "Ferrari's CEO has given no indication on who Fred Vasseur's replacement will be. Christian Horner, or someone else?",
+      "pubDate": "Thu, 17 Dec 2026 11:52:35 EST",
+      "source": "ESPN F1"
+    },
     {
       "title": "Ferrari want 'confident humility' from new team boss",
       "link": "https://www.bbc.co.uk/sport/formula1/articles/cq1433epmm2zo?at_medium=RSS",
       "description": "Ferrari chief executive officer Benedetto Vigna outlines the qualities he would want the next team principal to have.",
       "pubDate": "Thu, 17 Dec 2026 11:55:07 GMT",
-      "source": "BBC Sport F1"
-    },
-    {
-      "title": "Verstappen race engineer Lambiase to join McLaren in July",
-      "link": "https://www.bbc.co.uk/sport/formula1/articles/cq0l3dnrw3ngo?at_medium=RSS",
-      "description": "McLaren reach a deal with Red Bull for Max Verstappen's former race engineer Gianpiero Lambiase to join as their chief racing officer on 1 July next year.",
-      "pubDate": "Tue, 15 Dec 2026 17:35:05 GMT",
-      "source": "BBC Sport F1"
-    },
-    {
-      "title": "Vasseur resigns as Ferrari team boss after difficult season",
-      "link": "https://www.bbc.co.uk/sport/formula1/articles/c6lywezvrrn8o?at_medium=RSS",
-      "description": "Frederic Vasseur resigns as Ferrari team principal with immediate effect.",
-      "pubDate": "Mon, 14 Dec 2026 10:08:56 GMT",
-      "source": "BBC Sport F1"
-    },
-    {
-      "title": "Aston Martin ditch sponsor that supplies Israeli army",
-      "link": "https://www.bbc.co.uk/sport/formula1/articles/c6zxvznrkvpko?at_medium=RSS",
-      "description": "Aston Martin has ended its sponsorship contract with a company that makes drones for the Israeli army.",
-      "pubDate": "Sun, 13 Dec 2026 21:14:00 GMT",
-      "source": "BBC Sport F1"
-    },
-    {
-      "title": "FIA rejects McLaren bid to overturn Norris penalty",
-      "link": "https://www.bbc.co.uk/sport/formula1/articles/ck9d7800ej48o?at_medium=RSS",
-      "description": "F1's governing body rejects McLaren's attempt to overturn a penalty for Lando Norris in Abu Dhabi that cost them third place in the constructors' championship.",
-      "pubDate": "Sat, 12 Dec 2026 11:27:56 GMT",
       "source": "BBC Sport F1"
     }
   ]
