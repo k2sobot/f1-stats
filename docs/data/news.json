@@ -1,7 +1,14 @@
 {
-  "lastUpdated": "2026-12-21T14:25:43.730Z",
+  "lastUpdated": "2026-12-22T13:35:26.980Z",
   "total": 5,
   "articles": [
+    {
+      "title": "Discover the magic behind Wallace & Gromit and Shaun the Sheep",
+      "link": "https://www.bbc.co.uk/iplayer/episodes/m0033hjn?at_mid=jQKGOajVA1",
+      "description": "50 years of making a scene. Celebrating the creativity, characters and craft of Aardman",
+      "pubDate": "Mon, 21 Dec 2026 22:01:00 GMT",
+      "source": "BBC Sport F1"
+    },
     {
       "title": "The Chequered Flag Podcast",
       "link": "https://www.bbc.co.uk/iplayer/episode/m0036nkn?at_medium=RSS",
@@ -28,13 +35,6 @@
       "link": "https://www.bbc.co.uk/sport/formula1/articles/cq1433epmm2zo?at_medium=RSS",
       "description": "Ferrari chief executive officer Benedetto Vigna outlines the qualities he would want the next team principal to have.",
       "pubDate": "Thu, 17 Dec 2026 11:55:07 GMT",
-      "source": "BBC Sport F1"
-    },
-    {
-      "title": "Verstappen race engineer Lambiase to join McLaren in July",
-      "link": "https://www.bbc.co.uk/sport/formula1/articles/cq0l3dnrw3ngo?at_medium=RSS",
-      "description": "McLaren reach a deal with Red Bull for Max Verstappen's former race engineer Gianpiero Lambiase to join as their chief racing officer on 1 July next year.",
-      "pubDate": "Tue, 15 Dec 2026 17:35:05 GMT",
       "source": "BBC Sport F1"
     }
   ]
