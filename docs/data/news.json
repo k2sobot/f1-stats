@@ -1,14 +1,7 @@
 {
-  "lastUpdated": "2026-12-23T13:12:00.908Z",
+  "lastUpdated": "2026-12-24T13:21:10.585Z",
   "total": 5,
   "articles": [
-    {
-      "title": "RAYE performs her Mercury Prize-winning album with a live orchestra",
-      "link": "https://www.bbc.co.uk/iplayer/episode/m0035zls?at_mid=3VDDHT8DiA",
-      "description": "RAYE live at the Royal Albert Hall with the Heritage Orchestra and Flames Collective choir",
-      "pubDate": "Wed, 23 Dec 2026 00:52:55 GMT",
-      "source": "BBC Sport F1"
-    },
     {
       "title": "The Chequered Flag Podcast",
       "link": "https://www.bbc.co.uk/iplayer/episode/m0036nkn?at_medium=RSS",
@@ -35,6 +28,13 @@
       "link": "https://www.bbc.co.uk/sport/formula1/articles/cq1433epmm2zo?at_medium=RSS",
       "description": "Ferrari chief executive officer Benedetto Vigna outlines the qualities he would want the next team principal to have.",
       "pubDate": "Thu, 17 Dec 2026 11:55:07 GMT",
+      "source": "BBC Sport F1"
+    },
+    {
+      "title": "Verstappen race engineer Lambiase to join McLaren in July",
+      "link": "https://www.bbc.co.uk/sport/formula1/articles/cq0l3dnrw3ngo?at_medium=RSS",
+      "description": "McLaren reach a deal with Red Bull for Max Verstappen's former race engineer Gianpiero Lambiase to join as their chief racing officer on 1 July next year.",
+      "pubDate": "Tue, 15 Dec 2026 17:35:05 GMT",
       "source": "BBC Sport F1"
     }
   ]
