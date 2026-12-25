@@ -272,10 +272,9 @@ function renderDriverStandings(data) {
         <div class="standings-row">
             <div class="pos-badge ${getPositionClass(s.position)}">${s.position}</div>
             <div class="flex-1 min-w-0">
-                <div class="flex items-center gap-2">
-                    <span class="font-semibold truncate">${s.driver}</span>
-                    <span class="team-chip ${getTeamBadgeClass(s.team)}">${s.team.substring(0, 3).toUpperCase()}</span>
-                    ${s.driver === 'ANT' && s.position === 1 ? '<span class="wdc-chip">WDC</span>' : ''}
+                <div class="flex items-baseline gap-2 min-w-0">
+                    <span class="font-semibold">${s.driver}</span>
+                    <span class="team-name truncate">${s.team}</span>
                 </div>
             </div>
             <div class="pts">${s.points}<span>pts</span></div>
@@ -317,49 +316,27 @@ function renderNextRace(race) {
         roundEl.classList.toggle('is-finale', Boolean(race.isFinale));
     }
     document.getElementById('next-race-date').textContent = formatDate(race.date);
-    document.getElementById('next-race-circuit').textContent = `📍 ${race.circuit}${race.country ? ', ' + race.country : ''}`;
+    document.getElementById('next-race-circuit').textContent = [race.circuit, race.country].filter(Boolean).join(', ');
     
-    // Separate Race from other sessions
-    const raceSession = race.sessions.find(s => s.name === 'Race');
-    const otherSessions = race.sessions.filter(s => s.name !== 'Race');
-    
-    // Group sessions by day
-    const sessionsByDay = {};
-    otherSessions.forEach(s => {
+    const allByDay = {};
+    race.sessions.forEach(s => {
         const day = s.date.toLocaleDateString('en-US', { weekday: 'short' });
-        if (!sessionsByDay[day]) sessionsByDay[day] = [];
-        sessionsByDay[day].push(s);
+        if (!allByDay[day]) allByDay[day] = [];
+        allByDay[day].push(s);
     });
-    
-    let html = '';
-    
-    // Render sessions grouped by day
-    Object.entries(sessionsByDay).forEach(([day, sessions]) => {
-        html += `
-            <div class="mb-3">
-                <div class="day-label">${day}</div>
-                <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
-                    ${sessions.map(s => `
-                        <div class="session-chip">
-                            <span class="name">${s.name}</span>
-                            <span class="local">${formatDateTime(s.date)}</span>
-                            <span class="utc">${formatUTC(s.date)}</span>
-                        </div>
-                    `).join('')}
+
+    const html = Object.entries(allByDay).map(([day, sessions]) => `
+        <div class="day-block">
+            <div class="day-label">${day}</div>
+            ${sessions.map(s => `
+                <div class="session-row${s.name === 'Race' ? ' is-race' : ''}">
+                    <span class="name">${s.name}</span>
+                    <span class="local">${formatDateTime(s.date)}</span>
                 </div>
-            </div>`;
-    });
-    
-    // Race - full width, prominent
-    if (raceSession) {
-        html += `
-            <div class="race-highlight">
-                <div class="kicker">Race</div>
-                <span class="when">${formatDateTime(raceSession.date)}</span>
-                <span class="utc">${formatUTC(raceSession.date)}</span>
-            </div>`;
-    }
-    
+            `).join('')}
+        </div>
+    `).join('');
+
     document.getElementById('session-times').innerHTML = html;
 }
 function renderLatestResults(data) {
@@ -372,20 +349,16 @@ function renderLatestResults(data) {
         return;
     }
     
-    const cacheBadge = data.cached ? '<span class="ml-2 px-2 py-0.5 text-[10px] team-chip bg-gray-600">Cached</span>' : '';
+    const cacheBadge = data.cached ? '<span class="cal-badge" style="margin-left:0.5rem">Cached</span>' : '';
     header.innerHTML = `<span class="font-semibold">${data.sessionName}</span> — ${data.raceName}${cacheBadge}`;
-    
-    if (data.fastestLap) {
-        header.innerHTML += ` <span class="ml-2 text-purple-400 text-xs"><span class="px-1.5 py-0.5 bg-purple-500 rounded text-white font-bold">FL</span> ${data.fastestLap.driver}</span>`;
-    }
-    
+
     tbody.innerHTML = data.results.map(r => `
         <tr>
             <td><div class="pos-badge ${getPositionClass(r.position)}">${r.position}</div></td>
             <td>
                 <span class="font-medium">${r.driver}</span>
-                ${r.fastestLap ? '<span class="ml-1 px-1.5 py-0.5 bg-purple-500 text-white text-[10px] font-bold">FL</span>' : ''}
-                <span class="ml-2 team-chip ${getTeamBadgeClass(r.team)}">${r.team.substring(0, 3).toUpperCase()}</span>
+                <span class="team-name" style="margin-left:0.5rem">${r.team}</span>
+                ${r.fastestLap ? '<span class="fl-mark">FL</span>' : ''}
             </td>
             <td class="time">${r.time || '-'}</td>
         </tr>

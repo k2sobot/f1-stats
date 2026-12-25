@@ -22,7 +22,7 @@ function cacheName(date = new Date()) {
   const y = boundary.getUTCFullYear();
   const m = String(boundary.getUTCMonth() + 1).padStart(2, '0');
   const d = String(boundary.getUTCDate()).padStart(2, '0');
-  return `f1-stats-${y}${m}${d}`;
+  return `f1-stats-c-${y}${m}${d}`;
 }
 
 function purgeOldCaches() {
@@ -84,7 +84,7 @@ self.addEventListener('fetch', (event) => {
 
   if (isShellRequest(event.request) || isDataRequest(event.request)) {
     event.respondWith(
-      fetch(event.request)
+      fetch(event.request, { cache: 'reload' })
         .then((networkResponse) => {
           store(event.request, networkResponse);
           return networkResponse;

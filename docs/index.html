@@ -51,8 +51,8 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Titillium+Web:wght@400;600;700;900&display=swap" rel="stylesheet">
 
-    <link rel="stylesheet" href="assets/css/style.css?t=20261204c">
-    <script src="assets/js/app.js?t=20261204c" defer></script>
+    <link rel="stylesheet" href="assets/css/style.css?t=20261224c">
+    <script src="assets/js/app.js?t=20261224c" defer></script>
 </head>
 <body class="antialiased">
 
@@ -73,7 +73,6 @@
                 <div>
                     <h1 class="wordmark">Simple <span>F1</span> Stats</h1>
                     <div class="flex items-center gap-2 mt-1">
-                        <span class="beta-pill">Beta</span>
                         <span id="season-year" class="season-pill hidden sm:inline-block">2026 Season</span>
                     </div>
                 </div>
@@ -160,19 +159,15 @@
 
             <section class="panel" aria-labelledby="driver-standings-title">
                 <h2 id="driver-standings-title" class="panel-title">Driver Standings</h2>
-                <div id="driver-standings" class="space-y-0">
-                    <div class="skeleton h-12 mb-2"></div>
-                    <div class="skeleton h-12 mb-2"></div>
-                    <div class="skeleton h-12"></div>
+                <div id="driver-standings">
+                    <div class="skeleton skeleton-standings"></div>
                 </div>
             </section>
 
             <section class="panel" aria-labelledby="constructor-standings-title">
                 <h2 id="constructor-standings-title" class="panel-title">Constructor Standings</h2>
-                <div id="constructor-standings" class="space-y-0">
-                    <div class="skeleton h-12 mb-2"></div>
-                    <div class="skeleton h-12 mb-2"></div>
-                    <div class="skeleton h-12"></div>
+                <div id="constructor-standings">
+                    <div class="skeleton skeleton-standings"></div>
                 </div>
             </section>
 
@@ -197,11 +192,8 @@
 
             <section class="panel" aria-labelledby="news-title">
                 <h2 id="news-title" class="panel-title">F1 News</h2>
-                <p class="meta mb-4">Latest headlines from trusted sources.</p>
                 <div id="news-list">
-                    <div class="skeleton h-16 mb-2"></div>
-                    <div class="skeleton h-16 mb-2"></div>
-                    <div class="skeleton h-16"></div>
+                    <div class="skeleton skeleton-news"></div>
                 </div>
                 <div class="mt-4 text-right">
                     <span id="news-updated" class="updated">Updated daily</span>
@@ -235,8 +227,7 @@
                 <h2 id="install-title" class="panel-title">Install App</h2>
                 <div class="flex flex-col md:flex-row gap-6 items-start">
                     <div class="flex-shrink-0 qr-wrap">
-                        <img src="assets/qr-code.png" alt="Scan to visit F1 Stats" class="w-36 h-36">
-                        <p class="mt-2 text-xs text-center meta">Scan to open</p>
+                        <img src="assets/qr-code.png" alt="QR code for this site" class="w-36 h-36">
                     </div>
                     <div class="flex-1 space-y-4">
                         <div class="install-box">
@@ -259,7 +250,6 @@
                         </div>
                     </div>
                 </div>
-                <p class="mt-4 text-sm meta text-center">Works offline after first load. No app store needed.</p>
             </section>
 
             <section class="lg:col-span-2 panel" aria-labelledby="calendar-title">
@@ -333,7 +323,7 @@
                     location.reload();
                 }
             });
-            navigator.serviceWorker.register('/sw.js?v=11').then(reg => {
+            navigator.serviceWorker.register('/sw.js?v=12').then(reg => {
                 reg.update();
             }).catch(() => {});
         }
@@ -351,9 +341,7 @@
                             <div class="min-w-0">
                                 <span class="news-source">${a.source || 'F1'}</span>
                                 <h3 class="line-clamp-2">${a.title}</h3>
-                                ${a.description ? `<p class="line-clamp-2">${a.description}</p>` : ''}
                             </div>
-                            <span class="news-arrow">↗</span>
                         </a>
                     `).join('');
 
