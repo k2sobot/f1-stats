@@ -1,13 +1,27 @@
 {
-  "lastUpdated": "2026-12-29T14:38:30.446Z",
+  "lastUpdated": "2026-12-30T13:45:17.354Z",
   "total": 5,
   "articles": [
+    {
+      "title": "Christian Horner to Ferrari? What we know, obstacles and the Lewis Hamilton factor",
+      "link": "https://www.espn.com/f1/story/_/id/50918407/christian-horner-ferrari-lewis-hamilton",
+      "description": "How realistic is Christian Horner's return to F1 with Ferrari? ESPN explores the obstacles to a deal and what his arrival could mean for Lewis Hamilton.",
+      "pubDate": "Wed, 30 Dec 2026 06:03:33 EST",
+      "source": "ESPN F1"
+    },
     {
       "title": "From dream debut to Vegas heartbreak - Lindblad's first F1 season",
       "link": "https://www.bbc.co.uk/sport/formula1/articles/c9y7rrpyyzlmo?at_medium=RSS",
       "description": "Arvid Lindblad reflects on the highs and lows of his debut Formula 1 season, from an emotional first race in Melbourne to a painful mistake in Las Vegas.",
       "pubDate": "Tue, 29 Dec 2026 08:59:30 GMT",
       "source": "BBC Sport F1"
+    },
+    {
+      "title": "Who will be Ferrari's next F1 boss? MotoGP mastermind, Horner and other leading candidates",
+      "link": "https://www.espn.com/f1/story/_/id/50810720/ferrari-contenders-fred-vasseur-christian-horner",
+      "description": "From MotoGP champion Massimo Rivola to former Red Bull chief Christian Horner, ESPN assesses the contenders to replace Fred Vasseur at Ferrari.",
+      "pubDate": "Tue, 29 Dec 2026 02:40:18 EST",
+      "source": "ESPN F1"
     },
     {
       "title": "Horner in the running to be Ferrari team boss",
@@ -21,20 +35,6 @@
       "link": "https://www.bbc.co.uk/sport/formula1/articles/cm5y11jj84zyo?at_medium=RSS",
       "description": "After winning the F1 Academy title, Alisha Palmowski is preparing to compete at the Race of Champions, an event she once watched as a young fan.",
       "pubDate": "Sat, 26 Dec 2026 07:54:39 GMT",
-      "source": "BBC Sport F1"
-    },
-    {
-      "title": "Famous fans celebrate 50 years of Aardman's animation magic",
-      "link": "https://www.bbc.co.uk/iplayer/episode/m0033hjn?at_mid=lFkHAWY4c2",
-      "description": "50 years of making a scene. Celebrating the creativity, characters and craft of Aardman",
-      "pubDate": "Mon, 21 Dec 2026 22:01:00 GMT",
-      "source": "BBC Sport F1"
-    },
-    {
-      "title": "The Chequered Flag Podcast",
-      "link": "https://www.bbc.co.uk/iplayer/episode/m0036nkn?at_medium=RSS",
-      "description": "The Chequered Flag team look back on a historic 2026 Formula 1 season.",
-      "pubDate": "Fri, 18 Dec 2026 17:00:00 GMT",
       "source": "BBC Sport F1"
     }
   ]
