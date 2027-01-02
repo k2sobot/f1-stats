@@ -1,28 +1,7 @@
 {
-  "lastUpdated": "2027-01-01T14:36:32.120Z",
+  "lastUpdated": "2027-01-02T13:07:58.952Z",
   "total": 5,
   "articles": [
-    {
-      "title": "Antonelli's brilliance, Ferrari's party trick and F1's biggest flops of 2026",
-      "link": "https://www.espn.com/f1/story/_/id/50730896/formula-1-espn-2026-awards",
-      "description": "From Kimi Antonelli's Monza masterclass to Aston Martin's disastrous season, ESPN picks its winners and losers of F1 in 2026.",
-      "pubDate": "Thu, 31 Dec 2026 05:39:46 EST",
-      "source": "ESPN F1"
-    },
-    {
-      "title": "F1 champion Norris and ex-Wales captain Ramsey lead New Year Honours",
-      "link": "https://www.espn.com/f1/story/_/id/50919545/2027-new-year-honours-sports",
-      "description": "F1 champion Lando Norris, former Wales captain Aaron Ramsey and England cricketers Jonny Bairstow and Chris Woakes among stars featured on the New Year Honours list.",
-      "pubDate": "Wed, 30 Dec 2026 17:31:10 EST",
-      "source": "ESPN F1"
-    },
-    {
-      "title": "Christian Horner to Ferrari? What we know, obstacles and the Lewis Hamilton factor",
-      "link": "https://www.espn.com/f1/story/_/id/50918407/christian-horner-ferrari-lewis-hamilton",
-      "description": "How realistic is Christian Horner's return to F1 with Ferrari? ESPN explores the obstacles to a deal and what his arrival could mean for Lewis Hamilton.",
-      "pubDate": "Wed, 30 Dec 2026 06:03:33 EST",
-      "source": "ESPN F1"
-    },
     {
       "title": "The hidden psychology behind The Traitors' twists and betrayals",
       "link": "https://www.bbc.co.uk/iplayer/episode/m0035ykc?at_mid=TeeI7uUiLi",
@@ -35,6 +14,27 @@
       "link": "https://www.bbc.co.uk/sport/formula1/articles/c9y7rrpyyzlmo?at_medium=RSS",
       "description": "Arvid Lindblad reflects on the highs and lows of his debut Formula 1 season, from an emotional first race in Melbourne to a painful mistake in Las Vegas.",
       "pubDate": "Tue, 29 Dec 2026 08:59:30 GMT",
+      "source": "BBC Sport F1"
+    },
+    {
+      "title": "Horner in the running to be Ferrari team boss",
+      "link": "https://www.bbc.co.uk/sport/formula1/articles/cqd00j2734pxo?at_medium=RSS",
+      "description": "Ferrari approach Red Bull Racing's former team principal Christian Horner about their vacant role.",
+      "pubDate": "Mon, 28 Dec 2026 16:25:32 GMT",
+      "source": "BBC Sport F1"
+    },
+    {
+      "title": "From caravans to Las Vegas - Palmowski's road to F1 Academy glory",
+      "link": "https://www.bbc.co.uk/sport/formula1/articles/cm5y11jj84zyo?at_medium=RSS",
+      "description": "After winning the F1 Academy title, Alisha Palmowski is preparing to compete at the Race of Champions, an event she once watched as a young fan.",
+      "pubDate": "Sat, 26 Dec 2026 07:54:39 GMT",
+      "source": "BBC Sport F1"
+    },
+    {
+      "title": "The Chequered Flag Podcast",
+      "link": "https://www.bbc.co.uk/iplayer/episode/m0036nkn?at_medium=RSS",
+      "description": "The Chequered Flag team look back on a historic 2026 Formula 1 season.",
+      "pubDate": "Fri, 18 Dec 2026 17:00:00 GMT",
       "source": "BBC Sport F1"
     }
   ]
